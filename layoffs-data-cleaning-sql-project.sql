@@ -2,8 +2,6 @@
 -- SQL queries to clean and prepare layoffs dataset
 -- All code written in SQL
 
--- Data Cleaning
-
 SELECT *
 FROM layoffs;
 
